@@ -5,12 +5,13 @@
     "name": "Ttimer",
     "description": "一款功能较齐全的魔方计时快应用，旨在还原DCtimer的核心使用体验",
     "preview": [
-      "media/cube_timer_settings_rounded.png",
-      "media/cube_timer_0.00_rounded_2.png",
-      "media/cube_timer_group1_stats_rounded.png"
+      "media/主页内容展示.png",
+      "media/计时记录管理.png",
+      "media/自定义功能.png",
+      "media/计时惩罚.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/公式库封面.png",
+    "cover": "media/Ttimer封面new3.png",
     "author": [
       {
         "name": "TM_cat",
@@ -21,24 +22,24 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4.1",
-      "file_name": "downloads/Ttimer-1.4.1-release.rpk",
-      "versionCode": 10
+      "version": "1.4.2",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
+      "versionCode": 11
     },
     "xmrw5xring": {
-      "version": "1.4.1",
-      "file_name": "downloads/Ttimer-1.4.1-release.rpk",
-      "versionCode": 10
+      "version": "1.4.2",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
+      "versionCode": 11
     },
     "xmrw6": {
-      "version": "1.4",
-      "file_name": "downloads/Ttimer-1.4-release.rpk",
-      "versionCode": 10
+      "version": "1.4.2",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
+      "versionCode": 11
     },
     "xmb10p": {
-      "version": "1.4",
-      "file_name": "downloads/Ttimer-1.4-release.rpk",
-      "versionCode": 10
+      "version": "1.4.1",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.1.rpk",
+      "versionCode": 11
     }
   },
   "ext": {}
