@@ -3,7 +3,7 @@
     "id": "com.tmcat.timer",
     "restype": "quick_app",
     "name": "Ttimer",
-    "description": "一款功能较齐全的魔方计时快应用，旨在还原DCtimer的核心使用体验",
+    "description": "一款功能较齐全的魔方计时快应用，旨在还原DCtimer的核心使用体验\nv1.4.3\n[实验性]添加了对小米手环9Pro的支持\n列表增加翻页功能",
     "preview": [
       "media/主页内容展示.png",
       "media/计时记录管理.png",
@@ -22,24 +22,59 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4.2",
-      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
-      "versionCode": 11
+      "version": "1.4.3",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.3.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.4.3",
+          "content": "列表增加翻页功能"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.4.2",
-      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
-      "versionCode": 11
+      "version": "1.4.3",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.3.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.4.3",
+          "content": "列表增加翻页功能"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.4.2",
-      "file_name": "downloads/com.tmcat.timer.release.1.4.2.rpk",
-      "versionCode": 11
+      "version": "1.4.3",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.3.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.4.3",
+          "content": "列表增加翻页功能"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.4.1",
-      "file_name": "downloads/com.tmcat.timer.release.1.4.1.rpk",
-      "versionCode": 11
+      "version": "1.4.3",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.3-xmb10p.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.4.3",
+          "content": "列表增加翻页功能"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.4.3",
+      "file_name": "downloads/com.tmcat.timer.release.1.4.3-xmb10p.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.4.3",
+          "content": "[实验性]添加了对小米手环9Pro的支持\n列表增加翻页功能"
+        }
+      ]
     }
   },
   "ext": {}
